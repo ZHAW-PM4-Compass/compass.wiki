@@ -1,6 +1,8 @@
 [Home](https://github.com/ZHAW-PM4-Compass/compass/wiki)
 
 [01 Introduction & Goals](https://github.com/ZHAW-PM4-Compass/compass/wiki/01-Introduction-&-Goals)
+1. [Requirements Overview]
+1. [Quality Goals]
 
 [02 Constraints](https://github.com/ZHAW-PM4-Compass/compass/wiki/02-Constraints)
 
