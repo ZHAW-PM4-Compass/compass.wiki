@@ -4,7 +4,7 @@ Compass is a web application for the `Stadtmuur` organization, which allows the 
 
 The following use case diagram shows the requirements for the `Compass` app. The administrators shown in the diagram are derrative of the social workers (a social worker with admin permissions).
 
-![](https://raw.githubusercontent.com/wiki/ZHAW-PM4-Compass/compass/assets/use-case.png)
+![use case diagram](https://raw.githubusercontent.com/wiki/ZHAW-PM4-Compass/compass/assets/use-case.png)
 
 **Use Cases**
 | Id | Name |
@@ -18,7 +18,7 @@ The following use case diagram shows the requirements for the `Compass` app. The
 | 07 | manage users and roles |
 
 ## 2. Quality Goals
-Based on the ISO 25010 standard the following three quality goals are of highest importance to the major stakeholders.
+Based on the [ISO 25010 standard](https://iso25000.com/index.php/en/iso-25000-standards/iso-25010) the following three quality goals are of highest importance to the major stakeholders.
 The software is:
 * self-descriptive (quality characteristic: Interaction Capability)
 * performant (quality characteristic: Performance Efficiency)
