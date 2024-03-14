@@ -18,3 +18,15 @@ The following use case diagram shows the requirements for the `Compass` app. The
 | 07 | manage users and roles |
 
 ### 2. Quality Goals
+Based on the ISO 25010 standard the following three quality goals are of highest importance to the major stakeholders.
+The software is:
+* self-descriptive (quality characteristic: Interaction Capability)
+* performant (quality characteristic: Performance Efficiency)
+* secured against unauthorized users (quality characteristic: Security)
+ 
+### 3. Stakeholder
+| Stakeholder/Role | Description |
+|------------------|-------------|
+| participant | The participant is able to track his time, mood and special incidents |
+| social worker | The social worker is able to control/adjust the data of the paraticipants and is able to visualize the data or generate reports |
+| administrator | The administrator is an enhancement to the social worker and as additional rights to manage the users |
