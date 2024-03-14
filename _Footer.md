@@ -1,0 +1,1 @@
+These docs are adopted to the arc42 standard (https://arc42.org/)
