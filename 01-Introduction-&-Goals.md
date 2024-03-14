@@ -1,6 +1,6 @@
 Compass is a web application for the `Stadtmuur` organization, which allows the participants to record their working hours, track their mood, track exceptional incidents, create daily reports and visualize this information.
 
-### 1. Requirements Overview
+## 1. Requirements Overview
 
 The following use case diagram shows the requirements for the `Compass` app. The administrators shown in the diagram are derrative of the social workers (a social worker with admin permissions).
 
@@ -17,14 +17,14 @@ The following use case diagram shows the requirements for the `Compass` app. The
 | 06 | generate participant report |
 | 07 | manage users and roles |
 
-### 2. Quality Goals
+## 2. Quality Goals
 Based on the ISO 25010 standard the following three quality goals are of highest importance to the major stakeholders.
 The software is:
 * self-descriptive (quality characteristic: Interaction Capability)
 * performant (quality characteristic: Performance Efficiency)
 * secured against unauthorized users (quality characteristic: Security)
  
-### 3. Stakeholder
+## 3. Stakeholder
 | Stakeholder/Role | Description |
 |------------------|-------------|
 | participant | The participant is able to track his time, mood and special incidents |
