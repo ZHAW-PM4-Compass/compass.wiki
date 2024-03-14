@@ -1,4 +1,4 @@
-[Home](https://github.com/ZHAW-PM4-Compass/compass/wiki)
+[Start](https://github.com/ZHAW-PM4-Compass/compass/wiki)
 
 [01 Introduction & Goals](https://github.com/ZHAW-PM4-Compass/compass/wiki/01-Introduction-&-Goals)
 1. Requirements Overview
