@@ -24,7 +24,7 @@ The software is:
 * performant (quality characteristic: Performance Efficiency)
 * secured against unauthorized users (quality characteristic: Security)
  
-## 3. Stakeholder
+## 3. Stakeholders
 | Stakeholder/Role | Description |
 |------------------|-------------|
 | participant | The participant is able to track his time, mood and special incidents |
