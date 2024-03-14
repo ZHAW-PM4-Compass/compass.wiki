@@ -8,10 +8,15 @@
 [02 Constraints](https://github.com/ZHAW-PM4-Compass/compass/wiki/02-Constraints)
 
 [03 Context & Scope](https://github.com/ZHAW-PM4-Compass/compass/wiki/03-Context-&-Scope)
+1. Business Context
+1. Technical Context
 
 [04 Solution Strategy](https://github.com/ZHAW-PM4-Compass/compass/wiki/04-Solution-Strategy)
 
 [05 Building Block View](https://github.com/ZHAW-PM4-Compass/compass/wiki/05-Building-Block-View)
+1. Whitebox Overall System
+1. Level 2
+1. Level 3
 
 [06 Runtime View](https://github.com/ZHAW-PM4-Compass/compass/wiki/06-Runtime-View)
 
