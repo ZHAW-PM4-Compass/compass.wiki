@@ -5,7 +5,7 @@
 1. Quality Goals
 1. Stakeholders
 
-[02 Internal Organization](https://github.com/ZHAW-PM4-Compass/compass/wiki/01.01-Team-Organization-and-Coding-Guidelines)
+[02 Internal Organization](https://github.com/ZHAW-PM4-Compass/compass/wiki/02-Internal-Organization)
 1. Declared Interest
 1. Branching Model
 1. General Coding Style Guide
