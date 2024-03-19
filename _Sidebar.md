@@ -5,6 +5,11 @@
 1. Quality Goals
 1. Stakeholders
 
+[01.01 Team Organization and Coding Guidelines](https://github.com/ZHAW-PM4-Compass/compass/wiki/01.01-Team-Organization-and-Coding-Guidelines)
+1. Declared Interest
+1. Branching Model
+1. General Coding Style Guide
+
 [02 Constraints](https://github.com/ZHAW-PM4-Compass/compass/wiki/02-Constraints)
 
 [03 Context & Scope](https://github.com/ZHAW-PM4-Compass/compass/wiki/03-Context-&-Scope)
