@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|---|
 | Till Cadow  | ✅  | ✅  | ✅  |  ✅ |   |   |   |
 | Dario Brunner |  ✅ |   | ✅  |   |   |  ✅ |   |
-| Noah Baumgartner |   |   |   |   |  ✅ | ✅  | ✅  |
+| Noah Baumgartner |   |   |   | ✅ |  ✅ | ✅  | ✅  |
 | Jason Weber  |   |   |   |   | ✅  |   | ✅  |
 | Noe Zimmermann  | ✅  |   |   |   | ✅  | ✅  |  ✅ |
 | Timo Sigrist  | ✅  |   |   |   | ✅  | ✅  | ✅  |
