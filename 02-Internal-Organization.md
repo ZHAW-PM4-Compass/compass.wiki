@@ -12,9 +12,11 @@
 | Karim Elhayawan  |✅ | ✅  | ✅  |  ✅ |   |   |   |
 
 # 2. Branching Model
+We use the Feature-Branching Workflow as our Branching-Model with a protected main-Branch. Any changes that are to be merged into main require an approved pull request. Merged branches are then deleted so as to discourage branch reuse and keep branch amount manageable. 
 
-Open including
-- branch naming convention e.g.: Branch names follow the convention: "{issue title lower case and underscore separated}" (E.g "implement_main_class")
+![](https://wac-cdn.atlassian.com/dam/jcr:9b77665b-ee56-4e8c-a5f1-33388bcc9f93/cicd-basic-workflow.png?cdnVersion=270)
+
+- branch naming convention e.g.: Branch names follow the convention: "{feat|fix}/{short-description}" (E.g "feat/time-tracking")
 
 # 3. General Coding Style Guide
 
