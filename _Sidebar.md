@@ -28,6 +28,7 @@
 [08 Deployment View](https://github.com/ZHAW-PM4-Compass/compass/wiki/07-Deployment-View)
 
 [09 Crosscutting Concepts](https://github.com/ZHAW-PM4-Compass/compass/wiki/08-Crosscutting-Concepts)
+1. Domain / Data Model
 
 [10 Architectural Decisions](https://github.com/ZHAW-PM4-Compass/compass/wiki/09-Architectural-Decisions)
 
