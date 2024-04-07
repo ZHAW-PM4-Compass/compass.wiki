@@ -9,6 +9,10 @@
 1. Declared Interest
 1. Branching Model
 1. General Coding Style Guide
+1. Sprint Reviews and Sprint Retrospectives
+1. Sprint Retrospective Protocol Template
+1. Definition of Ready
+1. Definition of Done
 
 [03 Constraints](https://github.com/ZHAW-PM4-Compass/compass/wiki/03-Constraints)
 
