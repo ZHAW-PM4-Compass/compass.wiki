@@ -107,3 +107,28 @@ A Github issues template has been defined that covers and includes all the neces
 
 # 7. Definition of Done
 
+## Review of code changes
+
+All code changes have been reviewed and checked into github. At least one person reviewed the code (except for peer-coding).
+
+## Successful test
+
+All tests in the corresponding test-pipeline have been successfully executed and passed. The implemented unit-tests cover at least 85% of the code.
+
+## Code is formatted and commented
+
+The code is formatted (e.g. Ctrl+Alt+L in Intellij). There are no unnecessary line breaks and no code that is commented out. Where required the code is commented.
+
+## Test of UI
+
+All user interface elements have been tested on various screen sizes and resolutions and are user-friendly. 
+
+## Test of functionality
+
+The underlying git-issue is fully implemented. This also includes UAT-tests where present. The functionality has also been tested on different browsers and platforms and there is no bug in the code. 
+
+## Documentation
+
+Existing/ required documentations have been updated (e.g. API-documentation)
+
+
