@@ -4,7 +4,7 @@ The following C4 diagrams shows the architecture for the Compass app. The two di
 
 ![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/e3a548b4-25f7-432c-b012-373ee1ce3c25)
 
-´´´code
+```plantuml
 workspace {
 
     model {
@@ -41,4 +41,4 @@ workspace {
     }
 
 }
-´´´
+```
