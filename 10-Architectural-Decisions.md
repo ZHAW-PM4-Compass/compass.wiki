@@ -1,3 +1,5 @@
+## C4 Model
+
 The following C4 diagrams shows the architecture for the Compass app. The two diagrams System Context diagram and Container diagram were created with structurizr (https://structurizr.com/dsl)
 
 ![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/f9049964-d640-497b-b7cf-83e88c456d80)
@@ -47,3 +49,25 @@ workspace {
 
 }
 ```
+
+## Documenting architecture decisions
+
+We are following the [template](https://github.com/joelparkerhenderson/architecture-decision-record/tree/main/locales/en/templates/decision-record-template-by-michael-nygard) of [Michael Nygard - Documenting Architecture decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+
+All ADR-Decisions are found as separate markdown files in [docs/adr](./docs/adr)
+
+For further reading about ADR's visit [about ADR](https://github.com/joelparkerhenderson/architecture-decision-record/tree/main)
+
+### ADR Overview
+
+
+* [001_Application Architecture](/001_Application Architecture.md)
+* [002_Error Monitoring](/002_Error Monitoring.md)
+* [003_Execution Environment](/003_Execution Environment.md)
+* [004_Infrastructure Choice](/004_Infrastructure Choice.md)
+* [005_Development and Production](/005_Development and Production.md)
+* [006_Backend Technology](/006_Backend Technology.md)
+* [007_Persistence Technology](/007_Persistence Technology.md)
+* [008_Frontend Technology](/008_Frontend Technology.md)
+* [009_Source Code Hosting](/009_Source Code Hosting.md)
+* [010_Testing Frameworks](/010_Testing Frameworks.md)
