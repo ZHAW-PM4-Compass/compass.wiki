@@ -61,13 +61,14 @@ For further reading about ADR's visit [about ADR](https://github.com/joelparkerh
 ### ADR Overview
 
 
-* [001_Application Architecture](/001_Application Architecture.md)
-* [002_Error Monitoring](/002_Error Monitoring.md)
-* [003_Execution Environment](/003_Execution Environment.md)
-* [004_Infrastructure Choice](/004_Infrastructure Choice.md)
-* [005_Development and Production](/005_Development and Production.md)
-* [006_Backend Technology](/006_Backend Technology.md)
-* [007_Persistence Technology](/007_Persistence Technology.md)
-* [008_Frontend Technology](/008_Frontend Technology.md)
-* [009_Source Code Hosting](/009_Source Code Hosting.md)
-* [010_Testing Frameworks](/010_Testing Frameworks.md)
+* [001_Application Architecture](docs/adr/001_Application Architecture.md)
+* [002_Error Monitoring](docs/adr/002_Error Monitoring.md)
+* [003_Execution Environment](docs/adr/003_Execution Environment.md)
+* [004_Source Code Hosting](docs/adr/004_Source Code Hosting.md)
+* [005_Build and Dependency Management](docs/adr/005_Build and Dependency Management.md)
+* [006_Backend Technology](docs/adr/006_Backend Technology.md)
+* [007_Persistence Technology](docs/adr/007_Persistence Technology.md)
+* [008_Frontend Technology](docs/adr/008_Frontend Technology.md)
+* [009_Authentication Strategy](docs/adr/009_Authentication Strategy.md)
+
+
