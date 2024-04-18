@@ -35,6 +35,8 @@
 1. Domain / Data Model
 
 [10 Architectural Decisions](https://github.com/ZHAW-PM4-Compass/compass/wiki/10-Architectural-Decisions)
+1. C4 Model
+2. ADR
 
 [11 Quality Requirements](https://github.com/ZHAW-PM4-Compass/compass/wiki/11-Quality-Requirements)
 
