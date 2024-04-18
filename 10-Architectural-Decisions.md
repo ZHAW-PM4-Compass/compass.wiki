@@ -54,21 +54,21 @@ workspace {
 
 We are following the [template](https://github.com/joelparkerhenderson/architecture-decision-record/tree/main/locales/en/templates/decision-record-template-by-michael-nygard) of [Michael Nygard - Documenting Architecture decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
 
-All ADR-Decisions are found as separate markdown files in [docs/adr](./docs/adr)
+All ADR-Decisions are found as separate markdown files in [docs/adr](assets/adr)
 
 For further reading about ADR's visit [about ADR](https://github.com/joelparkerhenderson/architecture-decision-record/tree/main)
 
 ### ADR Overview
 
 
-* [001_Application Architecture](docs/adr/001_Application Architecture.md)
-* [002_Error Monitoring](docs/adr/002_Error Monitoring.md)
-* [003_Execution Environment](docs/adr/003_Execution Environment.md)
-* [004_Source Code Hosting](docs/adr/004_Source Code Hosting.md)
-* [005_Build and Dependency Management](docs/adr/005_Build and Dependency Management.md)
-* [006_Backend Technology](docs/adr/006_Backend Technology.md)
-* [007_Persistence Technology](docs/adr/007_Persistence Technology.md)
-* [008_Frontend Technology](docs/adr/008_Frontend Technology.md)
-* [009_Authentication Strategy](docs/adr/009_Authentication Strategy.md)
+* [001_Application Architecture](assets/adr/001_Application Architecture.md)
+* [002_Error Monitoring](assets/adr/002_Error Monitoring.md)
+* [003_Execution Environment](assets/adr/003_Execution Environment.md)
+* [004_Source Code Hosting](assets/adr/004_Source Code Hosting.md)
+* [005_Build and Dependency Management](assets/adr/005_Build and Dependency Management.md)
+* [006_Backend Technology](assets/adr/006_Backend Technology.md)
+* [007_Persistence Technology](assets/adr/007_Persistence Technology.md)
+* [008_Frontend Technology](assets/adr/008_Frontend Technology.md)
+* [009_Authentication Strategy](assets/adr/009_Authentication Strategy.md)
 
 
