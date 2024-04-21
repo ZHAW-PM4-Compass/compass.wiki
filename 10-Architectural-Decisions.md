@@ -2,8 +2,8 @@
 
 The following C4 diagrams shows the architecture for the Compass app. The two diagrams System Context diagram and Container diagram were created with structurizr (https://structurizr.com/dsl)
 
-![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/20ce785a-afe3-45dc-b933-d46fc36cd7d8)
-![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/4f990341-502b-4b06-8da9-d6f186734841)
+![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/04d14376-2c2e-4bb0-bb4b-23febb66a1d6)
+![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/b3ae0455-7b75-4bf3-989c-695c9ea1a9ca)
 
 ```plantuml
 workspace {
@@ -47,7 +47,7 @@ workspace {
                 description "Stores tracked time, mood, incidents, confirmations etc."
                 technology "PostgreSQL"
                 tags "database"
-                backend -> this "Creates, reads, updates and deletes business object"
+                backend -> this "Creates, reads, updates and deletes business object" "JSON/https"
             }
         }
         auth = softwareSystem "Authorisation" {
@@ -81,6 +81,7 @@ workspace {
         theme default
     }
 }
+
 ```
 
 ## Documenting architecture decisions
