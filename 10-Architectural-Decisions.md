@@ -2,34 +2,59 @@
 
 The following C4 diagrams shows the architecture for the Compass app. The two diagrams System Context diagram and Container diagram were created with structurizr (https://structurizr.com/dsl)
 
-![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/f9049964-d640-497b-b7cf-83e88c456d80)
-
-![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/640a6f1f-2d1f-4993-960f-a7876887a9b1)
+![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/20ce785a-afe3-45dc-b933-d46fc36cd7d8)
+![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/4f990341-502b-4b06-8da9-d6f186734841)
 
 ```plantuml
 workspace {
-
     model {
-        p = person "Participant"
-        sw = person "Social Worker"
-        admin = person "Admin"
+        p = person "Participant" {
+            description "The participant is able to track his time, mood and special incidents"
+        }
+        sw = person "Social Worker" {
+            description "The social worker is able to control/adjust the data of the paraticipants and is able to visualize the data or generate reports"
+        }
+        admin = person "Admin" {
+            description "The administrator is an enhancement to the social worker and as additional rights to manage the users"
+        }
         
         compass = softwareSystem "Compass Application" {
-            frontend = container "Compass Frontend" {
-                p -> this "tracks time, mood and incidents"
-                sw -> this "tracks time, mood and incidents, confirms time, views data and generates reports"
-                admin -> this "manages users and roles"
+            description "Test"
+            webapp = container "Web Application" {
+                description "Delivers the static content and the time tracking single page application"
+                technology "OpenApi"
+                p -> this "tracks time, mood and incidents using" "https"
+                sw -> this "tracks time, mood and incidents, confirms time, views data and generates reports using" "https"
+                admin -> this "additional to the Social Workers tasks, manages users and roles using" "https"            
             }
-            backend = container "Compass Backend" {
-                frontend -> this "Verifies and calls backend"
+            frontend = container "Single-Page Application" {
+                description "Provides all Compass functionalities via the web browser"
+                technology "NextJs with Tailwind"
+                webapp -> this "makes API calls to" "https"
+            }
+            mobile = container "Mobile Application" {
+                description "Provides all Compass functionalities via the mobile device"
+                technology "NextJs with Tailwind"
+                webapp -> this "makes API calls to" "https"
+            }
+            backend = container "Backend API Application" {
+                description "Provides Compass functionalities via REST/https API"
+                technology "Java and Spring Boot"
+                frontend -> this "makes API calls to" "https"
+                mobile -> this "makes API calls to" "https"
             }
             container "Database" {
+                description "Stores tracked time, mood, incidents, confirmations etc."
+                technology "PostgreSQL"
+                tags "database"
                 backend -> this "Creates, reads, updates and deletes business object"
             }
         }
         auth = softwareSystem "Authorisation" {
-            frontend -> this "authorises user"
-            this -> backend "provides token"
+            description "Auth0 provides authentication and authorization services for applications, making secure login and user management easier"
+            tags "authorisation"
+            backend -> this "makes API calls to" "https"
+            this -> backend "provides token" "https"
         }
     }
 
@@ -44,9 +69,17 @@ workspace {
             autolayout lr
         }
 
+        styles {
+            element "database" {
+                shape Cylinder
+            }
+            element "authorisation" {
+                background gray
+            }
+        }
+        
         theme default
     }
-
 }
 ```
 
