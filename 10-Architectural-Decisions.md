@@ -2,8 +2,9 @@
 
 The following C4 diagrams shows the architecture for the Compass app. The two diagrams System Context diagram and Container diagram were created with structurizr (https://structurizr.com/dsl)
 
-![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/04d14376-2c2e-4bb0-bb4b-23febb66a1d6)
-![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/b3ae0455-7b75-4bf3-989c-695c9ea1a9ca)
+![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/c312b542-c34c-4ef3-959c-869a7e39155c)
+![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/acef9d58-461a-4558-8373-e72f297b060d)
+
 
 ```plantuml
 workspace {
@@ -15,11 +16,11 @@ workspace {
             description "The social worker is able to control/adjust the data of the paraticipants and is able to visualize the data or generate reports"
         }
         admin = person "Admin" {
-            description "The administrator is an enhancement to the social worker and as additional rights to manage the users"
+            description "The administrator is an enhancement to the social worker and has additional rights to manage the users"
         }
         
         compass = softwareSystem "Compass Application" {
-            description "Test"
+            description "A time, mood and incident tracking application for Stadtmuur called Compass"
             webapp = container "Web Application" {
                 description "Delivers the static content and the time tracking single page application"
                 technology "OpenApi"
@@ -81,7 +82,6 @@ workspace {
         theme default
     }
 }
-
 ```
 
 ## Documenting architecture decisions
