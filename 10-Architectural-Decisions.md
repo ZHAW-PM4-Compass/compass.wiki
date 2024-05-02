@@ -5,7 +5,6 @@ The following C4 diagrams shows the architecture for the Compass app. The two di
 ![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/c312b542-c34c-4ef3-959c-869a7e39155c)
 ![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/acef9d58-461a-4558-8373-e72f297b060d)
 
-
 ```plantuml
 workspace {
     model {
@@ -18,7 +17,7 @@ workspace {
         admin = person "Admin" {
             description "The administrator is an enhancement to the social worker and has additional rights to manage the users"
         }
-        
+
         compass = softwareSystem "Compass Application" {
             description "A time, mood and incident tracking application for Stadtmuur called Compass"
             webapp = container "Web Application" {
@@ -26,7 +25,7 @@ workspace {
                 technology "OpenApi"
                 p -> this "tracks time, mood and incidents using" "https"
                 sw -> this "tracks time, mood and incidents, confirms time, views data and generates reports using" "https"
-                admin -> this "additional to the Social Workers tasks, manages users and roles using" "https"            
+                admin -> this "additional to the Social Workers tasks, manages users and roles using" "https"
             }
             frontend = container "Single-Page Application" {
                 description "Provides all Compass functionalities via the web browser"
@@ -78,7 +77,7 @@ workspace {
                 background gray
             }
         }
-        
+
         theme default
     }
 }
@@ -94,15 +93,13 @@ For further reading about ADR's visit [about ADR](https://github.com/joelparkerh
 
 ### ADR Overview
 
-
-* [001_Application Architecture](assets/001_Application%20Architecture.md)
-* [002_Error Monitoring](assets/002_Error%20Monitoring.md)
-* [003_Execution Environment](assets/003_Execution%20Environment.md)
-* [004_Source Code Hosting](assets/004_Source%20Code%20Hosting.md)
-* [005_Build and Dependency Management](assets/005_Build%20and%20Dependency%20Management.md)
-* [006_Backend Technology](assets/006_Backend%20Technology.md)
-* [007_Persistence Technology](assets/007_Persistence%20Technology.md)
-* [008_Frontend Technology](assets/008_Frontend%20Technology.md)
-* [009_Authentication Strategy](assets/009_Authentication%20Strategy.md)
-
-
+- [001_Application Architecture](assets/001_Application%20Architecture.md)
+- [002_Error Monitoring](assets/002_Error%20Monitoring.md)
+- [003_Execution Environment](assets/003_Execution%20Environment.md)
+- [004_Source Code Hosting](assets/004_Source%20Code%20Hosting.md)
+- [005_Build and Dependency Management](assets/005_Build%20and%20Dependency%20Management.md)
+- [006_Backend Technology](assets/006_Backend%20Technology.md)
+- [007_Persistence Technology](assets/007_Persistence%20Technology.md)
+- [008_Frontend Technology](assets/008_Frontend%20Technology.md)
+- [009_Authentication Strategy](assets/009_Authentication%20Strategy.md)
+- [010_Role Management](assets/010_Role%20Management.md)
