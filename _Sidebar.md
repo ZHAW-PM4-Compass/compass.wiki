@@ -22,10 +22,10 @@
 
 [05 Solution Strategy](https://github.com/ZHAW-PM4-Compass/compass/wiki/05-Solution-Strategy)
 
-[06 Building Block View](https://github.com/ZHAW-PM4-Compass/compass/wiki/06-Building-Block-View)
-1. Whitebox Overall System
-1. Level 2
-1. Level 3
+[06 C4 Model](https://github.com/ZHAW-PM4-Compass/compass/wiki/06-C4-Model)
+1. System Context diagram
+1. Container diagram
+1. Generating Code
 
 [07 Runtime View](https://github.com/ZHAW-PM4-Compass/compass/wiki/07-Runtime-View)
 
@@ -35,8 +35,7 @@
 1. Domain / Data Model
 
 [10 Architectural Decisions](https://github.com/ZHAW-PM4-Compass/compass/wiki/10-Architectural-Decisions)
-1. C4 Model
-2. ADR
+1. ADR
 
 [11 Quality Requirements](https://github.com/ZHAW-PM4-Compass/compass/wiki/11-Quality-Requirements)
 
