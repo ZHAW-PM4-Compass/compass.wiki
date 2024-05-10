@@ -35,7 +35,7 @@ The team commits itself to hold a combination sprint review/retrospective on the
 Protocols are filled by a rotating member of the team follwing the defined templates and saved in the directory structure for protocols on the Team's Teams channel. 
 
 # 5. Sprint Retrospective Protocol Template
-
+```
 ## 1. Was ist im Sprint optimal gelaufen?
 
 | Team Member  | Input |
@@ -67,7 +67,7 @@ Protocols are filled by a rotating member of the team follwing the defined templ
 - 
 -
 - 
-
+```
 # 6. Definition of Ready
 
 A Userstory is defined as ready when it fulfils the following criteria:
