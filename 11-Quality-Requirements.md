@@ -9,7 +9,6 @@
 | | Accuracy | The recorded working times must be valid and restricted from altering, once it is confirem.d | SC2 |
 | | Robustness| The system shall work reliable under all specified environment and operating conditions. | |
 | Security | Authenticity | The personal data of participants and their provided date should be secured. Only the social workers and the dedicated participant can view the data. | |
-| | Robustness| The system shall work reliable under all specified environment and operating conditions. | |
 ## 2. Quality Scenarios
 | Id | Scenario |
 |----|----|
