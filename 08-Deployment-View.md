@@ -32,6 +32,7 @@ Understanding the technical infrastructure used to execute the Compass App is cr
   - Single database server for data storage.
 
 **Deployment Diagram:**
+
 ![deployment_view](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/0ae790f8-3792-45f1-9ec4-f177cc889557)
 
 **Explanation:**
