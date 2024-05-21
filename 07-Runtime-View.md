@@ -73,18 +73,6 @@ Understanding how the building blocks of the Compass App perform their jobs and 
 ![stop_05](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/1cebe56e-4aac-4adc-ad72-ca9c0e53f14b)
 
 **Error and Exception Scenarios:**
-
-1. **Database Connection Failure:**
-    - **Scenario:** Backend fails to connect to PostgreSQL database.
-    - **Steps:**
-        1. Backend attempts to connect to the PostgreSQL database.
-        2. Connection fails due to network issues or database unavailability.
-        3. Backend logs the error and retries the connection after a predefined interval.
-        4. If the issue persists, backend raises an alert and notifies the admin.
-        5. Admin investigates and resolves the database issue.
-        6. Backend successfully reconnects and resumes normal operations.
-    - **Diagram:** Sequence diagram illustrating the error handling process.
-
-![db_06](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/d3d46a3f-6268-4e91-b396-aba7ace95ff3)
+In general we don't have a restart mechanism in case e.g. our database decides to stop working.
 
 By documenting these representative scenarios, we provide a clear understanding of how the Compass App’s building blocks interact at runtime, ensuring a comprehensive grasp of the system's behavior for all stakeholders.
