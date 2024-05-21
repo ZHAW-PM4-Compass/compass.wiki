@@ -38,6 +38,8 @@
 1. ADR
 
 [11 Quality Requirements](https://github.com/ZHAW-PM4-Compass/compass/wiki/11-Quality-Requirements)
+1. Quality Tree
+2. Quality Scenarios
 
 [12 Risks & Technical Debt](https://github.com/ZHAW-PM4-Compass/compass/wiki/12-Risks-&-Technical-Debt)
 
