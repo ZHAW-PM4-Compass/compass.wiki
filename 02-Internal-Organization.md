@@ -16,9 +16,9 @@ We use a combination of a trunk-based and feature-branching workflow as our bran
 
 ![](https://wac-cdn.atlassian.com/dam/jcr:9b77665b-ee56-4e8c-a5f1-33388bcc9f93/cicd-basic-workflow.png?cdnVersion=270)
 
-- branch naming convention e.g.: Branch names follow the convention: "{feat|fix}/{short-description}" (E.g "feat/time-tracking")
+- Branch names follow this convention: "{feat|fix}/{short-description}" (E.g "feat/time-tracking")
 
-Successful pull requests are merged into main and pushed to the staging environment and release tags are pushed to the production environment. 
+Successful pull requests are merged into the main branch and pushed to the staging environment. Pushes labeled with release tags are deployed to the production environment. 
 
 # 3. General Coding Style Guide
 
@@ -26,13 +26,11 @@ Successful pull requests are merged into main and pushed to the staging environm
 - DRY - principal
 - Code and JavaDoc are held in English
 - Git commit messages are appended with an issue key and are imperative (E.g. "Add unit test #2")
-- We try to develop in TDD fashion whenever possible
-- Unit tests follow the naming convention: "when{StateUnderTest}_expect{result}" (E.g. "whenParagraphIsEmpty_expectNoIndices")
 
 # 4. Sprint Reviews and Sprint Retrospectives
 
-The team commits itself to hold a combination sprint review/retrospective on the recuring Tuesday Online meeting.
-Protocols are filled by a rotating member of the team follwing the defined templates and saved in the directory structure for protocols on the Team's Teams channel. 
+All team members commit to hold a combination of sprint review/ retrospective on the recuring Tuesday online meeting.
+Protocols are completed by a team member using the specified templates and stored in the protocols directory on the team's Teams channel.
 
 # 5. Sprint Retrospective Protocol Template
 ```
@@ -74,17 +72,18 @@ A Userstory is defined as ready when it fulfils the following criteria:
 
 ## a. The userstory and its parts/tasks are defined and documented
 
-Every userstory is recorded as a Github issue. The userstory is made up of a summary title and if necessary an explanatory paragraph followed by a check-list of its constituent tasks in the Github Markdown style as defined by its assignees in the Issue description and not as a comment.   
-The list ensures that the assignes are clear and have thought about/communicated/documented the steps they will take to implement the userstory and that the rest of the team can guage the progress of the userstory. 
+Every userstory is recorded as a Github issue. The userstory contains a summary title and if necessary an explanatory paragraph followed by a checklist of its constituent tasks in the Github Markdown style. This content is defined by its assignees and added to the issue description and not as a comment.   
+
+The list ensures that the responsibilities are clear and that the responsible assignees have thought about/communicated/documented the steps they will take to implement the userstory and that the rest of the team can gauge the progress of the userstory. 
 
 ## b. The userstory acceptance criteria are defined and documented
 
-After the userstory checklist the issue description also includes a list of defined acceptance criteria that are unique to the userstory.  
-It also possible to include points from the "Definition of Done". 
+After the userstory checklist, the issue description also includes a list of defined acceptance criteria that are unique to the userstory.  
+It is also possible to include points from the "Definition of Done". 
 
 ## c. Dependencies to other userstories are identified and documented
 
-If the userstory is dependant on or is a dependant of another userstory, the Github issue in question is tagged with a short explenation.
+If the userstory is dependant on or is a dependant of another userstory, the Github issue in question is tagged with a short explanation.
 
 ## d. The userstory has been estimated by the team 
 
@@ -92,12 +91,11 @@ An estimate in storypoints was set by the team and documented in the issue.
 
 ## e. If necessary non-functional requirements are defined
 
-If needed non-functional requirements are documented in the userstory after the task checklist and before the acceptance criteria. 
+If needed, non-functional requirements are documented in the userstory after the task checklist and before the acceptance criteria. 
 
 ## f. The userstory has been assigned
 
-Functionality userstories are assigned to a duo of backend specialist and frontend specialist.   
-CI/CD are assigned according to 
+Functionality userstories are assigned to a duo of a backend specialist and a frontend specialist. 
 
 ## g. The target of the userstory is clear to the entire team
 
@@ -109,7 +107,7 @@ A Github issues template has been defined that covers and includes all the neces
 
 ## a. Review of code changes
 
-All code changes have been reviewed and checked into github. At least one person reviewed the code (except for peer-coding).
+All code changes have been reviewed and checked into Github. At least one person reviewed the code (except for peer-coding).
 
 ## b. Successful test
 
@@ -117,7 +115,7 @@ All tests in the corresponding test-pipeline have been successfully executed and
 
 ## c. Code is formatted and commented
 
-The code is formatted (e.g. Ctrl+Alt+L in Intellij). There are no unnecessary line breaks and no code that is commented out. Where required the code is commented.
+The code is formatted (e.g. Ctrl+Alt+L in Intellij). There are no unnecessary line breaks and no code that is commented out. Where required the code is commented
 
 ## d. Test of UI
 
@@ -125,7 +123,7 @@ All user interface elements have been tested on various screen sizes and resolut
 
 ## e. Test of functionality
 
-The underlying git-issue is fully implemented. This also includes UAT-tests where present. The functionality has also been tested on different browsers and platforms and there is no bug in the code. 
+The underlying git-issue is fully implemented. This also includes UAT tests where present. The functionality has also been tested on different browsers and platforms and there is no bug in the code. 
 
 ## f. Documentation
 
