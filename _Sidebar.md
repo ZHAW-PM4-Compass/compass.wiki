@@ -2,8 +2,8 @@
 
 [01 Introduction & Goals](https://github.com/ZHAW-PM4-Compass/compass/wiki/01-Introduction-&-Goals)
 1. Requirements Overview
-1. Quality Goals
-1. Stakeholders
+2. Goals
+3. Stakeholders
 
 [02 Internal Organization](https://github.com/ZHAW-PM4-Compass/compass/wiki/02-Internal-Organization)
 1. Declared Interest
