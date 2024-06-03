@@ -1,9 +1,9 @@
 The following C4 diagrams shows the architecture for the Compass app. The two diagrams System Context diagram and Container diagram were created with structurizr (https://structurizr.com/dsl)
 
-## 1.System Context diagram
+## 1. System Context diagram
 ![structurizr-SystemContext-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/c312b542-c34c-4ef3-959c-869a7e39155c)
 
-## 2.Container diagram
+## 2. Container diagram
 ![structurizr-Container-001](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/acef9d58-461a-4558-8373-e72f297b060d)
 
 ## 3. Generating Code
