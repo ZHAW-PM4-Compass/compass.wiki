@@ -23,9 +23,9 @@ Based on these goals we can conclude the following requirements:
 
 # 6. Stakeholder
 The main stakholders are the following:
-1. Social Worker (end-users)
+1. Social Worker (end-users):
 Wants an easy way to enter their time and mood.
-2. Participant (end-users )
+2. Participant (end-users):
 Wants a simple supporting tool to document the work time of the participant and gain insight into the occurence of critical events.
-3. Stadtmuur (client)
+3. Stadtmuur (client):
 Wants a simple and affordable app.
