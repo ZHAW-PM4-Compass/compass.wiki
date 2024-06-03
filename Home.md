@@ -10,7 +10,7 @@ Compass must be accessible via browser and must be mobile enabled. Either on-pre
 Privacy is a critical concern. Therefore, the system will operate without any external services for processing or storing data. All critical functions require strict access controls to ensure data privacy. The architecture is designed for easy maintenance, using well-documented, widely-adopted open-source solutions with straightforward updates and troubleshooting.
 
 # 4. Goals
-Our goal is to develop a web application for the “Stadtmuur” organization, which allows the participants to record their working hours. Additionally, the application provides functionalities for daily reports and mood feedback by both the social workers and the participants. We aim to provide a simple supporting tool for the social workers to document the work time of the participants, give feedback on their daily experience, and gain insights into the relation between their working time and assessment of their skills.
+Our goal is to develop a web application for the “Stadtmuur” organization, which allows the participants to record their working hours. Additionally, the application provides functionalities for daily reports and mood feedback by both the social workers and the participants. We aim to provide a simple supporting tool for the social workers to document the work time of the participants, give feedback on their daily experience, and track critical events. 
 
 # 5. Requirements
 Based on these goals we can conclude the following requirements:
@@ -24,5 +24,8 @@ Based on these goals we can conclude the following requirements:
 # 6. Stakeholder
 The main stakholders are the following:
 1. Social Worker (end-users)
-2. Participant (end-users)
-3. Stadtmuur ("contractor")
+Wants an easy way to enter their time and mood.
+2. Participant (end-users )
+Wants a simple supporting tool to document the work time of the participant and gain insight into the occurence of critical events.
+3. Stadtmuur (client)
+Wants a simple and affordable app.
