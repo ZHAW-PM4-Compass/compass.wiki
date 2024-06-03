@@ -9,8 +9,14 @@ Compass must be accessible via browser and must be mobile enabled. Either on-pre
 
 Privacy is a critical concern. Therefore, the system will operate without any external services for processing or storing data. All critical functions require strict access controls to ensure data privacy. The architecture is designed for easy maintenance, using well-documented, widely-adopted open-source solutions with straightforward updates and troubleshooting.
 
-# 4. Goals
+# 4. Quality Goals
 Our goal is to develop a web application for the “Stadtmuur” organization, which allows the participants to record their working hours. Additionally, the application provides functionalities for daily reports and mood feedback by both the social workers and the participants. We aim to provide a simple supporting tool for the social workers to document the work time of the participants, give feedback on their daily experience, and track critical events. 
+
+With regard to ISO 25010 this leads us to the following potential topics of interest:
+- Functional Suitability
+- Security
+- Maintainability 
+- Compatibility
 
 # 5. Requirements
 Based on these goals we can conclude the following requirements:
