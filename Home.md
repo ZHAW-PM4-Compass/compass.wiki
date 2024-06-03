@@ -22,6 +22,7 @@ Based on these goals we can conclude the following requirements:
 6. User Management: Authentication and authorization of users to protect access to personal and sensitive data. At least two roles: Participants and social worker
 
 # 6. Stakeholder
-1. Social Worker
-2. Participant
-3. Stadtmuur 
+The main stakholders are the following:
+1. Social Worker (end-users)
+2. Participant (end-users)
+3. Stadtmuur ("contractor")
