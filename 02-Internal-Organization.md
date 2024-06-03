@@ -12,7 +12,7 @@
 | Karim Elhayawan  |✅ | ✅  | ✅  |  ✅ |   |   |   |
 
 # 2. Branching Model
-We use a combination of a Trunk-Based and Feature-Branching Workflow as our Branching-Model with a protected main-Branch. Any changes that are to be merged into main require an approved pull request. Merged branches are then deleted so as to discourage branch reuse and keep branch amount manageable. 
+We use a combination of a trunk-based and feature-branching workflow as our branching-model with a protected main branch. Any changes intended for the main branch require an approved pull request. To discourage branch reuse and maintain a manageable number of branches, branches have to be deleted after they were merged. 
 
 ![](https://wac-cdn.atlassian.com/dam/jcr:9b77665b-ee56-4e8c-a5f1-33388bcc9f93/cicd-basic-workflow.png?cdnVersion=270)
 
