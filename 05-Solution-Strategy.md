@@ -1,7 +1,7 @@
 **Solution Strategy for Compass App**
 
 **Motivation:**
-The solution strategy for the Compass App is driven by the need to deliver a robust, scalable, and user-friendly application while efficiently managing development processes and leveraging appropriate technologies. By making informed decisions based on our quality goals and constraints, we aim to create a solution that aligns with both technical requirements and user expectations. Incorporating Auth0 for authentication enhances the app's security posture, and utilizing GitHub Actions for CI/CD pipelines ensures efficient development workflows and reliable release management. By automating deployment to stage environments upon merges into the main branch, we enhance development efficiency and deployment reliability while maintaining a robust testing environment.
+The solution strategy for the Compass app is driven by the need to deliver a robust, scalable, and user-friendly application while efficiently managing development processes and leveraging appropriate technologies. By making informed decisions based on our quality goals and constraints, we aim to create a solution that aligns with both technical requirements and user expectations. Incorporating Auth0 for authentication enhances the app's security posture, and utilizing GitHub Actions for CI/CD pipelines ensures efficient development workflows and reliable release management. By automating deployment to stage environments upon merges into the main branch, we enhance development efficiency and deployment reliability while maintaining a robust testing environment.
 
 **Technology Decisions:**
 
