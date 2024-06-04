@@ -111,7 +111,7 @@ All code changes have been reviewed and checked into Github. At least one person
 
 ## b. Successful test
 
-All tests in the corresponding test-pipeline have been successfully executed and passed. The implemented unit-tests cover at least 85% of the code.
+All tests in the corresponding test-pipeline have been successfully executed and passed.
 
 ## c. Code is formatted and commented
 
