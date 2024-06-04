@@ -26,6 +26,7 @@ Successful pull requests are merged into the main branch and pushed to the stagi
 - DRY - principal
 - Code and JavaDoc are held in English
 - Git commit messages are appended with an issue key and are imperative (E.g. "Add unit test #2")
+- Unit tests follow the naming convention: "when{StateUnderTest}_expect{result}" (E.g. "whenParagraphIsEmpty_expectNoIndices")
 
 # 4. Sprint Reviews and Sprint Retrospectives
 
