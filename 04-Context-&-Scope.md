@@ -1,4 +1,4 @@
-The following part delimits the system into technical and business context.
+The following part explains the system from a technical and business perspective.
 
 ## 1. Business Context
 The following figure shows the major inputs and outputs of the Compass app.
@@ -7,5 +7,5 @@ The following figure shows the major inputs and outputs of the Compass app.
 
 
 ## 2. Technical Context
-The following figure shows the technical interfaces and their linking to its environment.
+The following figure shows the technical interfaces and their linking to their environment.
 ![compass_context_technical](https://github.com/ZHAW-PM4-Compass/compass/assets/37737975/038e7d17-e04f-424a-b07d-a24fe6e2330c)
