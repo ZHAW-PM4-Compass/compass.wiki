@@ -1,7 +1,7 @@
 ## 1. Quality Tree
 | Quality Category | Quality | Description | Scenario |
 |----------|----------|----------|----------|
-| Usability | Ease of Use | Ease of use by the socail worker to invite new participants and confirm their times.| SC1 |
+| Usability | Ease of Use | Ease of use by the social worker to invite new participants and confirm their times.| SC1 |
 | | Ease of Use | Ease of use by the participants to record their working time and their mood. | SC2 |
 | | Ease of Use | Ease of use by the Social worker to graph the working times of a participant. | SC3 |
 | | Ease of Learning | The standard functions should be as easy and intuitive to use as possible without the need for lengthy prior instruction -> possible language barrier of participants. | SC3 |
