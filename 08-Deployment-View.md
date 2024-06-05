@@ -23,8 +23,8 @@ Understanding the technical infrastructure used to execute the Compass app is cr
 - **Development Environment:**
   - Utilizes local development machines for frontend and backend development.
   - Database may be hosted locally or in a development server.
-- **Testing Environment:**
-  - Utilizes dedicated testing servers or containers for frontend and backend testing.
+- **Staging Environment:**
+  - Utilizes dedicated staging servers or containers for frontend and backend testing.
   - Separate database server for testing purposes.
 - **Production Environment:**
   - Deployed on cloud infrastructure such as AWS, Google Cloud, or Azure.
