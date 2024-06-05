@@ -9,5 +9,5 @@
 | 5       | Performance Bottlenecks        | Specific features may cause the application to slow down significantly. | Conduct performance profiling and optimize critical code paths. |
 | 6        | User Interface Inconsistencies | Inconsistent UI elements can lead to a poor user experience.             | Standardize UI components and conduct regular usability testing. |
 | 7        | Testing Coverage               | Insufficient test coverage can lead to undetected bugs and issues.       | Increase unit and integration test coverage, adopt test-driven development (TDD). |
-| 8        | Code Duplication               | Duplicate code can lead to maintenance issues and bugs.                  | Refactor code to eliminate duplication, use DRY principles. |
+| 8        | Code Duplication               | Code duplication can lead to maintenance issues and bugs.                  | Refactor code to eliminate duplication, use DRY principles. |
 | 9       | Build/Deployment Process       | Manual build and deployment processes are error-prone and time-consuming. | Automate the build and deployment process using CI/CD pipelines. |
