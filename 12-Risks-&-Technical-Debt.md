@@ -2,7 +2,7 @@
 
 | Priority | Risk/Debt                      | Description                                                            | Mitigation Plan                      |
 |----------|--------------------------------|------------------------------------------------------------------------|--------------------------------------|
-| 1 | Unauthorized Access| Potential for unauthorized access. Sensitive user data must be protected. | Use of auth0 authentification service and token. |
+| 1 | Unauthorized Access| Potential for unauthorized access. Sensitive user data must be protected. | Use of Auth0 authentification service and token. |
 | 2 | Scalability Issues | Current architecture may not support growing number of users effectively. | Add more resources to cluster. |
 | 3        | Technical Documentation        | Insufficient documentation can lead to maintenance challenges and onboarding issues. | Develop comprehensive documentation and maintain it regularly. |
 | 4        | Third-Party Dependency Risks   | Reliance on third-party authentification service or libraries that may become deprecated or unsupported. | Regularly review dependencies and plan for alternative solutions. |
