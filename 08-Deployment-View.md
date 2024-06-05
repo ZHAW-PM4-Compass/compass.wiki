@@ -36,8 +36,8 @@ Understanding the technical infrastructure used to execute the Compass app is cr
 ![deployment_view](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/0ae790f8-3792-45f1-9ec4-f177cc889557)
 
 **Explanation:**
-- The deployment diagram illustrates the mapping of software building blocks (Frontend, Backend) to infrastructure elements (Servers).
+- The deployment diagram illustrates the mapping of software building blocks (frontend, backend) to infrastructure elements (servers).
 - In the production environment, load balancers distribute incoming traffic to multiple instances of the frontend and backend servers for scalability and fault tolerance.
 - The database server is shared and accessed by the backend server for data storage and retrieval.
 
-By documenting the deployment view, we ensure a clear understanding of the technical infrastructure supporting the Compass App across different deployment environments.
+By documenting the deployment view, we ensure a clear understanding of the technical infrastructure supporting the Compass app across different deployment environments.
