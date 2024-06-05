@@ -75,4 +75,4 @@ Understanding how the building blocks of the Compass App perform their jobs and 
 **Error and Exception Scenarios:**
 In general we don't have a restart mechanism in case e.g. our database decides to stop working.
 
-By documenting these representative scenarios, we provide a clear understanding of how the Compass App’s building blocks interact at runtime, ensuring a comprehensive grasp of the system's behavior for all stakeholders.
+By documenting these representative scenarios, we provide a clear understanding of how the Compass App’s building blocks interact at runtime, ensuring a comprehensive understanding of the system's behavior for all stakeholders.
