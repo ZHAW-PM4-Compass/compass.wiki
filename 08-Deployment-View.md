@@ -17,7 +17,7 @@ Understanding the technical infrastructure used to execute the Compass app is cr
 **Mapping of Building Blocks:**
 - Frontend Building Block mapped to Web Servers
 - Backend Building Block mapped to Application Servers
-- Database Building Block mapped to Database Server
+- Database Building Block mapped to Database Servers
 
 **Deployment in Different Environments:**
 - **Development Environment:**
