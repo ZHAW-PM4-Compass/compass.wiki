@@ -1,11 +1,13 @@
 # Frontend Technology
 
-## Status: Decided
+## Status: 
+
+Decided
 
 ## Context:
 
-In the development of the  project's frontend view layer, we need to choose a suitable framework and tooling to build interactive user interfaces.
- Several options are available, including Angular, React/Next.js, and Vue. The decision should consider factors such as developer experience, ecosystem support, performance, and scalability.
+In the development of the project's frontend view layer, we need to choose a suitable framework and tooling to build interactive user interfaces.
+Several options are available, including Angular, React/Next.js, and Vue. The decision should consider factors such as developer experience, ecosystem support, performance, and scalability.
 
 ## Decision:
 We have decided to use React with Next.js for the frontend view layer of the project, utilizing the Tailwind CSS framework for styling. We will base our project structure on the Next.js Boilerplate template.
@@ -18,6 +20,6 @@ We have decided to use React with Next.js for the frontend view layer of the pro
 
 * Next.js provides built-in features such as server-side rendering, static site generation, and automatic code splitting, which improve performance and SEO. Its file-based routing system simplifies navigation and code organization.
 
-* Leveraging the Next.js Boilerplate template provides a solid foundation for our project, including pre-configured settings, folder structure, and best practices. This accelerates project setup and ensures consistency across development environments.
+* Using the Next.js Boilerplate template provides a solid foundation for our project, including pre-configured settings, folder structure, and best practices. This accelerates project setup and ensures consistency across development environments.
 
 

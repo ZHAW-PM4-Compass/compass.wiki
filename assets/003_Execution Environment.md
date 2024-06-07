@@ -6,8 +6,8 @@ Decided
 
 ## Context
 
-In the development of our project stadtmuur for Zhaw, we need to make a decision regarding the deployment infrastructure, considering the risks associated with both on-premises and cloud-based solutions. 
-The project involves implementing Continuous Integration/Continuous Deployment (CI/CD) pipelines.
+In the development of our project Compass for ZHAW, we need to make a decision regarding the deployment infrastructure, considering the risks associated with both on-premises and cloud-based solutions. 
+The project involves implementing continuous integration/ continuous deployment (CI/CD) pipelines.
 
 ## Decision
 

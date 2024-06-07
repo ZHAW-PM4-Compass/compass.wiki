@@ -6,11 +6,11 @@ Decided
 
 ## Context
 
-In the development of the project's backend, we need to select an appropriate technology stack considering various options available, including Java, Kotlin, Java with Spring Boot, Node.js/Nest, Node.js/Express or Koa, PHP, and Polyglot (Multiple Languages). The decision should be based on factors such as team experience, project requirements, and ecosystem support.
+In the development of the project's backend, we need to select an appropriate technology stack considering various options available, including Java, Kotlin, Java with Spring Boot, Node.js/Nest, Node.js/Express or Koa, PHP, and Polyglot (multiple languages). The decision should be based on factors such as team experience, project requirements, and ecosystem support.
 
 ## Decision
 
-We have decided to use Java with Spring Boot for developing the backend of the Zhaw project.
+We have decided to use Java with Spring Boot for developing the backend of the ZHAW project.
 This decision is based on the team's expertise with Java and Spring Boot, as well as the robust ecosystem and features provided by Spring Boot for building scalable and maintainable applications.
 
 * The team has significant experience with Java and Spring Boot, making it the most familiar and efficient choice for development. Leveraging existing expertise reduces the learning curve and accelerates development timelines.

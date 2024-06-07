@@ -6,20 +6,20 @@ Decided
 
 ## Context
 
-The project's will be a web application. The architecture options therefore considered include a monolith, layered architecture, and microservices.
+The project will be a web application. The architecture options considered therefore include a monolith, layered architecture, and microservices.
 * Monolith: One deployment with one code base and data base
-    * Pro: Easy to manage,simplicity,Re-usage of Code 
+    * Pro: Easy to manage, simplicity, re-usage of code 
     * Con: Scalability, code bottleneck, flexibility
 * Layered Architecture: 
-    * Pro: Separation of concerns,flexibility and scalability, ease of deployment
+    * Pro: Separation of concerns, flexibility and scalability, ease of deployment
     * Con: Performance overhead, increased complexity, duplication
 * Microservices: 
     * Pro: Flexibility, independence, variance of technologies
-    * Con: Complexity, Operative Overhead, Challenges with Network
+    * Con: Complexity, operative overhead, challenges with network
 
 ## Decision
 
-Opt for a Layered Architecture with two applications communicating over REST interfaces, balancing complexity and modularity. Seperating Frontend and Backend.
+Opt for a layered architecture with two applications communicating over REST interfaces, balancing complexity and modularity. Seperating frontend and backend.
 
 ## Consequences
 
