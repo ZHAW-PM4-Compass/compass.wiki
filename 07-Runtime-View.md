@@ -44,7 +44,8 @@ Understanding how the building blocks of the Compass App perform their jobs and 
         5. Frontend uses the token for subsequent API requests to the backend.
     - **Diagram:** Sequence diagram illustrating the authentication process.
 
-![auth_03](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/b0d22975-a3dc-4962-9318-91de5ba6d896)
+![runtime](https://github.com/ZHAW-PM4-Compass/compass/assets/37737975/416b3012-4cd1-4a7a-a1ef-a842fc92cba3)
+
 
 **Operation and Administration:**
 
