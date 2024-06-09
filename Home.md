@@ -33,5 +33,7 @@ The main stakholders are the following:
 Wants an easy way to enter their time and mood.
 2. Participant (end-users):
 Wants a simple supporting tool to document the work time of the participant and gain insight into the occurence of critical events.
-3. Stadtmuur (client):
+3. Administrator (end-user):
+Wants an easy way to maintain the app.
+4. Stadtmuur (client):
 Wants a simple and affordable app.
