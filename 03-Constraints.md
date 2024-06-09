@@ -7,11 +7,10 @@ As architects of the Compass App, it's important to understand the constraints t
 
 | Constraint                  | Explanation                                                                                                   |
 |-----------------------------|---------------------------------------------------------------------------------------------------------------|
-| Platform Compatibility      | The app must be compatible with major mobile platforms (iOS, Android)                                         |
+| Compatibility               | The app must be compatible with major mobile platforms (iOS, Android)                                         |
 | Maintainability             | The app can be modified, corrected, adapted or improved due to changes in environment or requirements.        |
-| Data Privacy Regulations    | Compliance with data privacy laws and regulations to safeguard user information.                              |
-| Security Standards          | Adherence to industry-standard security protocols to protect user data from unauthorized access or breaches.  |
-| Performance Efficiency      | 
+| Security                    | Adherence to industry-standard security protocols to protect user data from unauthorized access or breaches.  |
+| Performance Efficiency      | The app provides appropriate performance, realtive to the amount of resources used.                           |
 
 **Organizational and Political Constraints:**
 
@@ -20,6 +19,7 @@ As architects of the Compass App, it's important to understand the constraints t
 | Budgetary Limitations       | Development efforts must stay within the allocated time/budget constraints of the PM4-module                  |
 | Timeline Constraints        | Meeting deadlines and milestones                                                                              |
 | Stakeholder Requirements    | Incorporating feedback and addressing requirements from our stakeholder (Stadtmuur)                           |
+| Data Privacy Regulations    | Compliance with data privacy laws and regulations to safeguard user information.                              |
 
 **Conventions:**
 
