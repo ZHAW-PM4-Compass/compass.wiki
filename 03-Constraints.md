@@ -11,6 +11,7 @@ As architects of the Compass App, it's important to understand the constraints t
 | Maintainability             | The app can be modified, corrected, adapted or improved due to changes in environment or requirements.        |
 | Data Privacy Regulations    | Compliance with data privacy laws and regulations to safeguard user information.                              |
 | Security Standards          | Adherence to industry-standard security protocols to protect user data from unauthorized access or breaches.  |
+| Performance Efficiency      | 
 
 **Organizational and Political Constraints:**
 
