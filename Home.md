@@ -13,7 +13,6 @@ Privacy is a critical concern. Therefore, the system will operate without any ex
 Our goal is to develop a web application for the “Stadtmuur” organization, which allows the participants to record their working hours. Additionally, the application provides functionalities for daily reports and mood feedback by both the social workers and the participants. We aim to provide a simple supporting tool for the social workers to document the work time of the participants, give feedback on their daily experience, and track critical events. 
 
 With regard to ISO 25010 this leads us to the following potential topics of interest:
-- Functional Suitability
 - Security
 - Maintainability 
 - Performance Efficiency
