@@ -16,6 +16,7 @@ With regard to ISO 25010 this leads us to the following potential topics of inte
 - Functional Suitability
 - Security
 - Maintainability 
+- Performance Efficiency
 - Compatibility
 
 # 5. Requirements
