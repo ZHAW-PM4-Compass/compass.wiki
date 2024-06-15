@@ -1,5 +1,3 @@
-**Glossary for Compass App**
-
 **Motivation:**
 Defining domain and technical terms ensures a shared understanding among stakeholders and minimizes the use of synonyms. This glossary serves as a comprehensive reference for understanding the terminology used within the Compass app domain and technical discussions.
 
