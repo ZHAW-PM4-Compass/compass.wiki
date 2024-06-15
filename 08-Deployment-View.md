@@ -1,5 +1,3 @@
-**Deployment View for Compass App**
-
 **Motivation:**
 Understanding the technical infrastructure used to execute the Compass app is crucial as it influences system performance, scalability, and reliability. By documenting the deployment view, we ensure clarity on how software building blocks are mapped to infrastructure elements across different environments.
 
