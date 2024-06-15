@@ -1,7 +1,7 @@
 **Motivation:**
 The solution strategy for the Compass app is driven by the need to deliver a robust, scalable, and user-friendly application while efficiently managing development processes and using appropriate technologies. By making informed decisions based on our quality goals and constraints, we aim to create a solution that aligns with both technical requirements and user expectations. Incorporating Auth0 for authentication enhances the app's security, and utilizing GitHub Actions for CI/CD pipelines ensures efficient development workflows and reliable release management. By automating deployment to stage environments after merges into the main branch, we enhance development efficiency and deployment reliability while maintaining a robust testing environment.
 
-# Technology Decisions
+# 1. Technology Decisions
 
 | Quality Goal      | Scenario                                                  | Solution Approach                                                                                                    | Link to Details                      |
 |-------------------|-----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------------|
@@ -9,21 +9,21 @@ The solution strategy for the Compass app is driven by the need to deliver a rob
 | Scalability       | Anticipated increase in user amount and data volume         | Using Docker containers and Kubernetes orchestration to manage multiple pods (backend and frontend) in a cloud environment, enabling simple scaling and load balancing based on demand. | [Docker](https://www.docker.com/)                           |
 | Maintainability   | Ease of code maintenance and future updates               | Embracing PostgreSQL as the database of choice for its robustness, reliability, and compatibility with both frontend and backend technologies, facilitating data management and updates. | [PostgreSQL](https://www.postgresql.org/)                           |
 
-# Top-Level Decomposition
+# 2. Top-Level Decomposition
 
 | Quality Goal      | Scenario                                                  | Solution Approach                                                                                                    | Link to Details                      |
 |-------------------|-----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------------|
 | Flexibility       | Accommodating evolving user requirements                  | Implementing a microservices architecture with Spring Boot for backend services and Next.js for frontend components, simplifying independent scaling, deployment, and updates of functionalities. | -                           |
 | Extensibility     | Integration of third-party services        | Utilizing API endpoints in Spring Boot to expose backend functionalities, allowing  integration of external services, while using Next.js server-side rendering for dynamic frontend interactions. | -              |
 
-# Key Quality Goals
+# 3. Key Quality Goals
 
 | Quality Goal  | Scenario                                                  | Solution Approach                                                                                                    | Link to Details                      |
 |---------------|-----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------------|
 | Security      | Protection of user data and prevention of data breaches        | Using Auth0 for secure authentication and authorization, providing robust identity management features, including multi-factor authentication and social login integrations, to safeguard user accounts and sensitive data. | [Auth0](https://auth0.com/)                           |
 | Usability     | Intuitive user experience and ease of navigation           | Working wiht React/Next.js for frontend development to create responsive, interactive user interfaces with fast page loads, smooth transitions, and intuitive navigation. Enhancing overall usability and user satisfaction. | -                       |
 
-# Organizational Decisions
+# 4. Organizational Decisions
 
 | Quality Goal          | Scenario                                                  | Solution Approach                                                                                                    | Link to Details                      |
 |-----------------------|-----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|-------------------------------------|
