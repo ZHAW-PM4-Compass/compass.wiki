@@ -38,6 +38,9 @@
 1. Generating Code
 
 [07 Runtime View](https://github.com/ZHAW-PM4-Compass/compass/wiki/07-Runtime-View)
+1. Important Use Cases
+1. Interactions at Critical External Interfaces
+1. Operation and Administration
 
 [08 Deployment View](https://github.com/ZHAW-PM4-Compass/compass/wiki/08-Deployment-View)
 
@@ -45,7 +48,6 @@
 1. Domain / Data Model
 
 [10 Architectural Decisions](https://github.com/ZHAW-PM4-Compass/compass/wiki/10-Architectural-Decisions)
-1. ADR
 
 [11 Quality Requirements](https://github.com/ZHAW-PM4-Compass/compass/wiki/11-Quality-Requirements)
 1. Quality Tree
