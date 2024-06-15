@@ -1,9 +1,7 @@
-**Constraints for Compass App**
-
 **Motivation:**
 As architects of the Compass App, it's important to understand the constraints that influence our design and development decisions. Constraints can origin from various sources, ranging from technical limitations to organizational policies. Recognizing and handling these constraints is crucial for ensuring the success and viability of the app.
 
-**Technical Constraints:**
+# 1. Technical Constraints:
 
 | Constraint                  | Explanation                                                                                                   |
 |-----------------------------|---------------------------------------------------------------------------------------------------------------|
@@ -12,7 +10,7 @@ As architects of the Compass App, it's important to understand the constraints t
 | Security                    | Adherence to industry-standard security protocols to protect user data from unauthorized access or breaches.  |
 | Performance Efficiency      | The app provides appropriate performance, realtive to the amount of resources used.                           |
 
-**Organizational and Political Constraints:**
+# 2. Organizational and Political Constraints:
 
 | Constraint                  | Explanation                                                                                                   |
 |-----------------------------|---------------------------------------------------------------------------------------------------------------|
@@ -21,7 +19,7 @@ As architects of the Compass App, it's important to understand the constraints t
 | Stakeholder Requirements    | Incorporating feedback and addressing requirements from our stakeholder (Stadtmuur)                           |
 | Data Privacy Regulations    | Compliance with data privacy laws and regulations to safeguard user information.                              |
 
-**Conventions:**
+# 3. Conventions:
 
 | Constraint                  | Explanation                                                                                                         |
 |-----------------------------|---------------------------------------------------------------------------------------------------------------------|
