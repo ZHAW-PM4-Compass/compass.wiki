@@ -18,6 +18,9 @@
 1. Definition of Done
 
 [03 Constraints](https://github.com/ZHAW-PM4-Compass/compass/wiki/03-Constraints)
+1. Technical Constraints
+1. Organizational and Political Constraints
+1. Conventions
 
 [04 Context & Scope](https://github.com/ZHAW-PM4-Compass/compass/wiki/04-Context-&-Scope)
 1. Business Context
