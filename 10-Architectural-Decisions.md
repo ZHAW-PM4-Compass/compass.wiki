@@ -1,5 +1,3 @@
-## 1. Documenting architecture decisions
-
 We are following the [template](https://github.com/joelparkerhenderson/architecture-decision-record/tree/main/locales/en/templates/decision-record-template-by-michael-nygard) of [Michael Nygard - Documenting Architecture decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
 
 All ADR-Decisions are found as separate markdown files in [assets/](/assets)
