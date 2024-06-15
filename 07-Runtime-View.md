@@ -45,7 +45,7 @@ Understanding how the building blocks of the Compass App perform their jobs and 
 ![runtime](https://github.com/ZHAW-PM4-Compass/compass/assets/37737975/416b3012-4cd1-4a7a-a1ef-a842fc92cba3)
 
 
-# 3 .Operation and Administration
+# 3. Operation and Administration
 
 1. **Launch and Start-Up:**
     - **Scenario:** Starting the Compass App.
