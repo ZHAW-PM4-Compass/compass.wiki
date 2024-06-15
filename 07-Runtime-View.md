@@ -1,9 +1,7 @@
-**Runtime View for Compass App**
-
 **Motivation:**
 Understanding how the building blocks of the Compass App perform their jobs and communicate at runtime is essential. This runtime view helps communicate the architecture to stakeholders who may find static models (such as the building block view or deployment view) less accessible. By capturing and documenting representative scenarios, we illustrate the concrete behavior and interactions of the system’s components.
 
-**Important Use Cases:**
+# 1. Important Use Cases 
 
 1. **Track Time (Use Case 01):**
     - **Scenario:** Participant or social worker tracks time.
@@ -32,7 +30,7 @@ Understanding how the building blocks of the Compass App perform their jobs and 
 
 ![confirm_time_02](https://github.com/ZHAW-PM4-Compass/compass/assets/100800711/7be7ddaf-af94-47c7-8392-03e21f44df21)
 
-**Interactions at Critical External Interfaces:**
+# 2. Interactions at Critical External Interfaces
 
 1. **Integration with Auth0:**
     - **Scenario:** User authentication via Auth0.
@@ -47,7 +45,7 @@ Understanding how the building blocks of the Compass App perform their jobs and 
 ![runtime](https://github.com/ZHAW-PM4-Compass/compass/assets/37737975/416b3012-4cd1-4a7a-a1ef-a842fc92cba3)
 
 
-**Operation and Administration:**
+# 3 .Operation and Administration
 
 1. **Launch and Start-Up:**
     - **Scenario:** Starting the Compass App.
