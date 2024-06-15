@@ -23,11 +23,11 @@
 1. Business Context
 1. Technical Context
 
-[05 Solution Strategy](https://github.com/ZHAW-PM4-Compass/compass/wiki/05-Solution-Strategy)
-Technology Decisions
-Top-Level Decomposition
-Key Quality Goals
-Organizational Decisions
+[05 Solution Strategy](https://github.com/ZHAW-PM4-Compass/compass/wiki/05-Solution-Strategy)  
+Technology Decisions  
+Top-Level Decomposition  
+Key Quality Goals  
+Organizational Decisions  
 
 [06 C4 Model](https://github.com/ZHAW-PM4-Compass/compass/wiki/06-C4-Model)
 1. System Context diagram
